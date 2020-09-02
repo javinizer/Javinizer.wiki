@@ -1,1 +1,1 @@
-[Page](https://github.com/jvlflame/Javinizer/blob/master/docs/en-US/Javinizer.md)
+[Installation](https://github.com/jvlflame/Javinizer/wiki/Installation)
